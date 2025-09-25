@@ -2,6 +2,10 @@
 
 A modern blog website built with Astro, TypeScript, and Tailwind CSS, featuring responsive design and custom typography scaling.
 
+you can see it live in action:
+
+https://stackblitz.com/github/content-island/workshop-final-step
+
 ## 🚀 Project Structure
 
 ```
